@@ -1,6 +1,6 @@
 cask "bitrig" do
-  version "0.35.0"
-  sha256 "d7beba4063f38a481c53048e0731e66e28f10612507a4534fc138b92c1af0495"
+  version "0.36.0"
+  sha256 "0d90f892ff58a81b084247e333e95ab2c4a460ca343a23657509e2109a28b3ac"
 
   url "https://downloads.bitrig.com/bitrig-#{version}.zip"
   name "Bitrig"
