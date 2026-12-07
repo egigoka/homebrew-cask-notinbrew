@@ -1,15 +1,15 @@
 cask "unifi-os-server" do
-  version "5.1.42"
+  version "6.0.24"
 
   on_arm do
-    sha256 "9447258ffb1b254b565c99c17ef5aff41297b23f15536a04e308222308864936"
+    sha256 "3b8a5b481acba24be0777dc14a695cbb629c13a5221a9accbde3c67285b33800"
 
-    url "https://fw-download.ubnt.com/data/unifi-os-server/fd85-macOS-dmg-arm64-#{version}-b062ce8f-543e-4b20-8c05-d607e2f188a0.dmg"
+    url "https://fw-download.ubnt.com/data/unifi-os-server/fdbe-macOS-dmg-arm64-#{version}-594c9a80-7822-5d06-b9cb-d1daf3b97721.dmg"
   end
   on_intel do
-    sha256 "7cd9f14ed4910174f534bb16031a0d4db95f8ccb9d4968cfe901b2ca06023f6e"
+    sha256 "1019a3043a8520362bd0502ceb21f5f6b1949f3baedd45e9b4aeefd971dff3e6"
 
-    url "https://fw-download.ubnt.com/data/unifi-os-server/ae0e-macOS-dmg-amd64-#{version}-3d3a0922-8150-450a-af82-54e70bc3b6e0.dmg"
+    url "https://fw-download.ubnt.com/data/unifi-os-server/72d9-macOS-dmg-amd64-#{version}-2d03150a-8079-5745-82b6-379d78c4c677.dmg"
   end
 
   name "UniFi OS Server"
