@@ -18,6 +18,11 @@ cask "lowkey" do
   app "lowkey.app"
   binary "#{appdir}/lowkey.app/Contents/Helpers/lowkeyctl"
 
+  postflight do
+    system_command "/usr/bin/xattr",
+                   args: ["-dr", "com.apple.quarantine", "#{appdir}/lowkey.app"]
+  end
+
   zap trash: [
     "~/.config/lowkey",
     "~/Library/Application Support/Lowkey",
