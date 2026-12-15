@@ -1,13 +1,13 @@
 cask "chunker" do
-  version "1.21.0"
+  version "1.22.1"
 
   on_arm do
-    sha256 "b092ce4ff055aee28709a334fcf1b2a07b53e820c3e22dfb3dacfb3b3cde48e4"
+    sha256 "4ec99600e7baa7dc7b5a8d81217472081aa2c9bac8baa09d39d579e572830d2e"
 
     url "https://github.com/HiveGamesOSS/Chunker/releases/download/#{version}/Chunker-#{version}-arm64-mac.dmg"
   end
   on_intel do
-    sha256 "f57cfb497d5f67e00210d6679e7e458892a6e06776f811dfb4af81c98ba474cb"
+    sha256 "fa537508cd23e8343ec673aabc51c454df50c386e6027ad68028d218c8c05839"
 
     url "https://github.com/HiveGamesOSS/Chunker/releases/download/#{version}/Chunker-#{version}-amd64-mac.dmg"
   end
