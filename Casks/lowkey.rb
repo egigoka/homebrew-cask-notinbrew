@@ -18,9 +18,8 @@ cask "lowkey" do
   app "lowkey.app"
   binary "#{appdir}/lowkey.app/Contents/Helpers/lowkeyctl"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/lowkey.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/lowkey.app"]
   end
 
   zap trash: [
