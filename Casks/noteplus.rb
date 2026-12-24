@@ -1,6 +1,6 @@
 cask "noteplus" do
-  version "27.7.5"
-  sha256 "492c653109b40bb5addbca465c2f259cfd341752e38d2805c7d299d32f4365bf"
+  version "27.8.0"
+  sha256 "3a612a6205e1bc108fcc0f901db1ac4602be075f92d69a3fd1d686a309153a4e"
 
   url "https://files.noteplus.com/macos/#{version}/NotePlus.dmg"
   name "NotePlus"

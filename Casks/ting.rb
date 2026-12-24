@@ -1,6 +1,6 @@
 cask "ting" do
-  version "0.8.0"
-  sha256 "b0b552f533b54a93951b21c6b558ce30bf4ef9fc34cf5123380cdbdead1c8e7b"
+  version "0.9.3"
+  sha256 "e264c6839c2ce59935ffd0da022392ff7b35b7ed9ea6b1d675bbc3e735388881"
 
   url "https://github.com/bobuk-io/ting/releases/download/v#{version}/Ting-#{version}-universal.zip"
   name "Ting"
