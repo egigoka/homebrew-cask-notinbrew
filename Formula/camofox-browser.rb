@@ -1,8 +1,8 @@
 class CamofoxBrowser < Formula
   desc "Headless anti-detection browser automation server for AI agents"
   homepage "https://github.com/jo-inc/camofox-browser"
-  url "https://github.com/jo-inc/camofox-browser/archive/refs/tags/v1.19.0.tar.gz"
-  sha256 "9e32d23acbd0c225d95e1e382147f8cb1c71f7669f0a9c7bce7595e2621a8484"
+  url "https://github.com/jo-inc/camofox-browser/archive/refs/tags/v1.20.0.tar.gz"
+  sha256 "e1ff46992bec8124fd30074d8cdfebce33064c0154ad6834bdef9948520cf337"
   license "MIT"
 
   livecheck do
