@@ -1,6 +1,6 @@
 cask "groundwork" do
-  version "0.1.0"
-  sha256 "7d849ef4138d02c701fff9364e33a649f2f255e596ef2e9985e61982c67382ef"
+  version "0.1.1"
+  sha256 "2caa4246eccc7efa11194501e9e886a4f5bfc60de85d6497dd8424bc25cbb8e3"
 
   url "https://github.com/bobuk-io/groundwork/releases/download/v#{version}/Groundwork-#{version}-universal.zip"
   name "Groundwork"
