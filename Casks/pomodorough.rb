@@ -1,6 +1,6 @@
 cask "pomodorough" do
-  version "1.0,38b5486ec99e5e1cf38485f6cf2059a0bfc8f91d"
-  sha256 "91e0f42a64f082dedbed0b4f742aac978bea82f0261ce77dd19b51ca4bdb75f1"
+  version "1.0,743ae8287061fd9bf76a44cdf5895611d3d13cbc"
+  sha256 "a333661e745f9a7933f69ddf35186327ee121d1d603d616f849e9ea93ef59441"
 
   url "https://github.com/Pomodoro-Everywhere/pomodorough-apple/archive/#{version.csv.second}.tar.gz?version=#{version.csv.first}"
   name "Pomodorough"

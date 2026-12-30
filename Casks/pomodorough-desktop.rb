@@ -1,6 +1,6 @@
 cask "pomodorough-desktop" do
-  version "0.64.0"
-  sha256 "14cd0ba8696717ac772d255cf053e24705c6e42227342448e00853045dd0eada"
+  version "0.65.0"
+  sha256 "10492475c31217717ae855c4d7b499746bad884506aeb41292545d244a113edb"
 
   url "https://github.com/Pomodoro-Everywhere/pomodorough-desktop/releases/download/v#{version}/pomodorough_linux-#{version}.tar.gz"
   name "Pomodorough Desktop"
